@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>{{a.title}} {{a.episode}}</h1>{% if a.video %}<video controls playsinline src="{{a.video}}"></video>{% else %}<p>No video available.</p>{% endif %}<p>{{a.description}}</p>{% if a.downloadable and a.video %}<a class="btn" href="{{a.video}}" download target="_blank" rel="noopener">Download / open video</a>{% endif %}{% endblock %}
